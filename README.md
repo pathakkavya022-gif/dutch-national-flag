@@ -1,0 +1,10 @@
+CLEAN AND EASY DUTCH NATIONAL FLAG CODE
+ALGORITHM:
+LOW=POSITION FOR 0
+MID=CURRENT ELEMENT
+HIGH=POSITION FOR 2
+IF arr[mid]==0->swap with low,low++
+IF arr[mid]==1->mid++
+IF arr[mid]==2->swap with high,high--
+TIME COMPLEXITY->O(N)
+USED FOR SORTING 0S,1S,2S.
